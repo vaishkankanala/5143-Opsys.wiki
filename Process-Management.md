@@ -1,5 +1,4 @@
 # Process Management
-![Process Life Cycle](https://github.com/user-attachments/assets/a3099c8f-8749-44a6-816d-3c082c87d782)
 <img src="https://github.com/user-attachments/assets/a3099c8f-8749-44a6-816d-3c082c87d782" width="400" />
 ## What is a Process?
 
