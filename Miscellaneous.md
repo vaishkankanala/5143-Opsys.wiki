@@ -1,9 +1,8 @@
 # Miscellaneous
 
-<img src="https://github.com/user-attachments/assets/28796346-2540-46e2-b96b-4263171ddd2b" width="400" />
-
 This section covers essential but often overlooked Operating System concepts that enhance system performance, debugging, and resource management.
 
+<img src="https://github.com/user-attachments/assets/28796346-2540-46e2-b96b-4263171ddd2b" width="400" />
 ---
 
 ## System Performance
