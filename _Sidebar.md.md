@@ -1,6 +1,10 @@
 # 🌐 Wiki Navigation
 ---
 
+> 🌟 **Explore these topics to master Operating Systems concepts and improve your understanding of system design and architecture!**
+
+---
+
 ## 📂 [Operating System Basics](Operating-System-Basics)
 - Kernel  
 - System Calls  
@@ -98,9 +102,5 @@
 - Debugging Tools  
 - Kernel Types  
 - Virtual Machines
-
----
-
-> 🌟 **Explore these topics to master Operating Systems concepts and improve your understanding of system design and architecture!**
 
 ---
