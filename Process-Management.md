@@ -1,6 +1,6 @@
 # Process Management
 ![Process Life Cycle](https://github.com/user-attachments/assets/a3099c8f-8749-44a6-816d-3c082c87d782)
-<img src="https://github.com/user-attachments/assets/a3099c8f-8749-44a6-816d-3c082c87d782" width="200" />
+<img src="https://github.com/user-attachments/assets/a3099c8f-8749-44a6-816d-3c082c87d782" width="400" />
 ## What is a Process?
 
 A process is an active instance of a program in execution. It consists of multiple components, including:
