@@ -1,7 +1,4 @@
 # 🌐 Wiki Navigation
-
-<img src="https://github.com/user-attachments/assets/dbb76470-7e75-4752-aa64-d643c4e49b82" width="50" />
-
 ---
 
 ## 📂 [Operating System Basics](Operating-System-Basics)
