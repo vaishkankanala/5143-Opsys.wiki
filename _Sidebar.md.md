@@ -1,115 +1,105 @@
 # 🌐 Wiki Navigation
+
+![isolated-flat-compass_23-2147737853](https://github.com/user-attachments/assets/dbb76470-7e75-4752-aa64-d643c4e49b82)
 ---
 
-## 📂 **Operating System Basics**
-
-- [Kernel](Operating-System-Basics#kernel)  
-- [System Calls](Operating-System-Basics#system-calls)  
-- [User Mode vs. Kernel Mode](Operating-System-Basics#user-mode-vs-kernel-mode)  
-- [Bootstrapping/Boot Process](Operating-System-Basics#bootstrapping-boot-process)  
-- [Operating System Types](Operating-System-Basics#operating-system-types)
-
----
-
-## 🧑‍💻 **Process Management**
-
-- [Process](Process-Management#process)  
-- [Threads](Process-Management#threads)  
-- [Process States](Process-Management#process-states)  
-- [Multitasking & Multiprocessing](Process-Management#multitasking-multiprocessing)  
-- [Process Synchronization](Process-Management#process-synchronization)  
-- [IPC (Inter-Process Communication)](Process-Management#inter-process-communication)
+## 📂 [Operating System Basics](Operating-System-Basics)
+- Kernel  
+- System Calls  
+- User Mode vs. Kernel Mode  
+- Bootstrapping/Boot Process  
+- Operating System Types
 
 ---
 
-## ⚙️ **Process Scheduling**
-
-- [CPU Scheduling](Process-Scheduling#cpu-scheduling)  
-- [Scheduling Algorithms](Process-Scheduling#scheduling-algorithms)  
-  - [First-Come, First-Served (FCFS)](Process-Scheduling#first-come-first-served)  
-  - [Round Robin (RR)](Process-Scheduling#round-robin)  
-  - [Priority Scheduling](Process-Scheduling#priority-scheduling)
-
----
-
-## 🔒 **Synchronization and Concurrency**
-
-- [Critical Section & Race Conditions](Synchronization-and-Concurrency#critical-section-race-conditions)  
-- [Semaphores and Mutexes](Synchronization-and-Concurrency#semaphores-mutexes)  
-- [Deadlock and Starvation](Synchronization-and-Concurrency#deadlock-and-starvation)  
-- [Producer-Consumer Problem](Synchronization-and-Concurrency#producer-consumer-problem)
+## 🧑‍💻 [Process Management](Process-Management)
+- Process  
+- Threads  
+- Process States  
+- Multitasking & Multiprocessing  
+- Process Synchronization  
+- IPC (Inter-Process Communication)
 
 ---
 
-## 🚫 **Deadlock**
-
-- [Deadlock Conditions](Deadlock#deadlock-conditions)  
-- [Deadlock Detection & Prevention](Deadlock#deadlock-detection-prevention)  
-- [Banker’s Algorithm](Deadlock#bankers-algorithm)  
-- [Resource Allocation Graphs](Deadlock#resource-allocation-graphs)
-
----
-
-## 🧠 **Memory Management**
-
-- [Memory Allocation Techniques](Memory-Management#memory-allocation-techniques)  
-- [Paging & Segmentation](Memory-Management#paging-segmentation)  
-- [Page Replacement Algorithms](Memory-Management#page-replacement-algorithms)  
-- [Thrashing & Fragmentation](Memory-Management#thrashing-fragmentation)
+## ⚙️ [Process Scheduling](Process-Scheduling)
+- CPU Scheduling  
+- Scheduling Algorithms  
+  - First-Come, First-Served (FCFS)  
+  - Round Robin (RR)  
+  - Priority Scheduling
 
 ---
 
-## 📁 **File Systems**
-
-- [File Allocation Methods](File-Systems#file-allocation-methods)  
-- [Disk Scheduling Algorithms](File-Systems#disk-scheduling-algorithms)  
-- [RAID Levels & Journaling](File-Systems#raid-levels-journaling)  
-- [Access Control Lists (ACL)](File-Systems#access-control-lists-acl)
-
----
-
-## 📥 **Input/Output Management**
-
-- [Device Drivers](Input-Output-Management#device-drivers)  
-- [Direct Memory Access (DMA)](Input-Output-Management#direct-memory-access-dma)  
-- [Interrupts & Polling](Input-Output-Management#interrupts-polling)  
-- [Disk Scheduling Algorithms](Input-Output-Management#disk-scheduling-algorithms)
+## 🔒 [Synchronization and Concurrency](Synchronization-and-Concurrency)
+- Critical Section & Race Conditions  
+- Semaphores and Mutexes  
+- Deadlock and Starvation  
+- Producer-Consumer Problem
 
 ---
 
-## 🛡️ **Security and Protection**
-
-- [Authentication & Authorization](Security-and-Protection#authentication-authorization)  
-- [Encryption & Access Control](Security-and-Protection#encryption-access-control)  
-- [Malware and System Threats](Security-and-Protection#malware-and-system-threats)  
-- [Intrusion Detection Systems (IDS)](Security-and-Protection#intrusion-detection-systems-ids)
-
----
-
-## 🚀 **Advanced Topics and Algorithms**
-
-- [Virtualization & Containerization](Advanced-Topics-and-Algorithms#virtualization-containerization)  
-- [Distributed Systems](Advanced-Topics-and-Algorithms#distributed-systems)  
-- [Real-Time Systems](Advanced-Topics-and-Algorithms#real-time-systems)  
-- [Key Algorithms](Advanced-Topics-and-Algorithms#key-algorithms)
+## 🚫 [Deadlock](Deadlock)
+- Deadlock Conditions  
+- Deadlock Detection & Prevention  
+- Banker’s Algorithm  
+- Resource Allocation Graphs
 
 ---
 
-## 🌍 **Networking Concepts**
-
-- [Socket Programming](Networking-Concepts#socket-programming)  
-- [Remote Procedure Calls (RPC)](Networking-Concepts#remote-procedure-calls-rpc)  
-- [Packet Scheduling & Fair Queuing](Networking-Concepts#packet-scheduling-fair-queuing)
+## 🧠 [Memory Management](Memory-Management)
+- Memory Allocation Techniques  
+- Paging & Segmentation  
+- Page Replacement Algorithms  
+- Thrashing & Fragmentation
 
 ---
 
-## 📝 **Miscellaneous**
+## 📁 [File Systems](File-Systems)
+- File Allocation Methods  
+- Disk Scheduling Algorithms  
+- RAID Levels & Journaling  
+- Access Control Lists (ACL)
 
-- [System Performance](Miscellaneous#system-performance)  
-- [System Calls](Miscellaneous#system-calls)  
-- [Debugging Tools](Miscellaneous#debugging-tools)  
-- [Kernel Types](Miscellaneous#kernel-types)  
-- [Virtual Machines](Miscellaneous#virtual-machines)
+---
+
+## 📥 [Input/Output Management](Input-Output-Management)
+- Device Drivers  
+- Direct Memory Access (DMA)  
+- Interrupts & Polling  
+- Disk Scheduling Algorithms
+
+---
+
+## 🛡️ [Security and Protection](Security-and-Protection)
+- Authentication & Authorization  
+- Encryption & Access Control  
+- Malware and System Threats  
+- Intrusion Detection Systems (IDS)
+
+---
+
+## 🚀 [Advanced Topics and Algorithms](Advanced-Topics-and-Algorithms)
+- Virtualization & Containerization  
+- Distributed Systems  
+- Real-Time Systems  
+- Key Algorithms
+
+---
+
+## 🌍 [Networking Concepts](Networking-Concepts)
+- Socket Programming  
+- Remote Procedure Calls (RPC)  
+- Packet Scheduling & Fair Queuing
+
+---
+
+## 📝 [Miscellaneous](Miscellaneous)
+- System Performance  
+- System Calls  
+- Debugging Tools  
+- Kernel Types  
+- Virtual Machines
 
 ---
 
