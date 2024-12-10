@@ -1,4 +1,4 @@
-#Process Scheduling
+# Process Scheduling
 
 <img src="https://github.com/user-attachments/assets/6f2b2638-497e-4eca-a64b-ef981150eec8" width="400" />
 
