@@ -1,6 +1,6 @@
 # Input/Output Management
 
-<img src="https://github.com/user-attachments/assets/336adfbb-eaab-42c6-a47e-b75929142cc0" width="200" />
+<img src="https://github.com/user-attachments/assets/336adfbb-eaab-42c6-a47e-b75929142cc0" width="400" />
 
 ## Core Concepts
 - **Device Drivers**: These are specialized software components that enable the operating system to communicate with and control hardware devices. They act as a bridge, ensuring that the OS can manage peripheral devices like printers, network cards, and storage devices.
