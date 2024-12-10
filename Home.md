@@ -1,3 +1,14 @@
+<h3>Operating System Wiki Completion Progress</h3>
+<div class="progress-container">
+    <div class="progress-bar" id="progress-bar">0%</div>
+</div>
+<div class="badge" id="badge">🎉 Achievement Unlocked!</div>
+
+<button onclick="updateProgress(25)">Complete 25%</button>
+<button onclick="updateProgress(50)">Complete 50%</button>
+<button onclick="updateProgress(75)">Complete 75%</button>
+<button onclick="updateProgress(100)">Complete 100%</button>
+
 # 🎉 Welcome to the Operating Systems Wiki! 🚀
 
 Welcome to the ultimate guide to **Operating Systems (OS)**! Whether you're a beginner curious about how your computer works or an advanced learner diving into complex concepts, this Wiki has you covered!
