@@ -1,4 +1,5 @@
 # Operating System Basics
+![Operating Systems](https://github.com/user-attachments/assets/b30be733-8205-4363-8ffc-575ab86c27c0)
 
 ## Core Concepts
 
@@ -36,4 +37,3 @@ Distributed operating systems manage multiple interconnected computers as a sing
 Embedded systems are specialized operating systems optimized for dedicated devices, prioritizing reliability and efficiency for specific tasks.
 
 ---
-![Operating Systems](https://github.com/user-attachments/assets/b30be733-8205-4363-8ffc-575ab86c27c0)
