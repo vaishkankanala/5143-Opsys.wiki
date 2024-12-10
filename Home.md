@@ -2,6 +2,10 @@
 
 Welcome to the ultimate guide to **Operating Systems (OS)**! Whether you're a beginner curious about how your computer works or an advanced learner diving into complex concepts, this Wiki has you covered!
 
+## 👶 **New to Operating Systems (OS) !?? WATCH THIS!**
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GjNp0bBrjmU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
 ## 🔍 **What’s Inside?**
 
 Explore the fascinating world of Operating Systems through the following topics:
