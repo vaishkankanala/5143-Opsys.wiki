@@ -3,12 +3,6 @@
     <div class="progress-bar" id="progress-bar">0%</div>
 </div>
 <div class="badge" id="badge">🎉 Achievement Unlocked!</div>
-
-<button onclick="updateProgress(25)">Complete 25%</button>
-<button onclick="updateProgress(50)">Complete 50%</button>
-<button onclick="updateProgress(75)">Complete 75%</button>
-<button onclick="updateProgress(100)">Complete 100%</button>
-
 <style>
 .progress-container {
     width: 100%;
@@ -37,6 +31,11 @@
     display: block;
 }
 </style>
+
+<button onclick="updateProgress(25)">Complete 25%</button>
+<button onclick="updateProgress(50)">Complete 50%</button>
+<button onclick="updateProgress(75)">Complete 75%</button>
+<button onclick="updateProgress(100)">Complete 100%</button>
 
 
 # 🎉 Welcome to the Operating Systems Wiki! 🚀
