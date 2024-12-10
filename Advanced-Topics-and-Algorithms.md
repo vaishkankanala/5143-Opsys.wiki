@@ -1,15 +1,21 @@
-# 🚀 Advanced Topics and Algorithms
+# Advanced Topics and Algorithms
 
-## 🌐 Distributed Systems
-- **Virtualization**: 🖥️ Running multiple OS instances.
-- **Containerization**: 📦 Lightweight OS virtualization.
-- **Distributed Synchronization**: 🔗 Algorithms ensuring consistency.
+<img src="https://github.com/user-attachments/assets/504035b9-9002-4e72-81ad-5bedc53ddaac" width="400" />
 
-## 🔄 Real-Time Systems
-- **Hard vs. Soft Real-Time Systems**: ⏱️ Critical and non-critical applications.
+## Distributed Systems
+- **Virtualization**: Running multiple instances of an operating system on the same physical machine, enabling better resource utilization.
+- **Containerization**: A lightweight form of virtualization where applications run in isolated containers, ensuring efficient resource use.
+- **Distributed Synchronization**: Algorithms that ensure consistency across multiple systems in a distributed environment.
 
-## 🔬 Key Algorithms
-- 🧑‍🔬 **Peterson’s Algorithm**: Ensures mutual exclusion.
-- 🔁 **Ricart–Agrawala Algorithm**: Distributed mutual exclusion.
+---
 
-![Advanced Topics](https://via.placeholder.com/800x400 "Advanced Topics")
+## Real-Time Systems
+- **Hard vs. Soft Real-Time Systems**: Hard real-time systems have strict timing constraints, while soft real-time systems can tolerate occasional delays.
+
+---
+
+## Key Algorithms
+- **Peterson’s Algorithm**: A classic algorithm for ensuring mutual exclusion in critical sections of processes.
+- **Ricart–Agrawala Algorithm**: A distributed algorithm for achieving mutual exclusion across multiple systems.
+
+---
