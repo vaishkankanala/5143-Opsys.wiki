@@ -37,4 +37,4 @@ Embedded systems are specialized operating systems optimized for dedicated devic
 
 ---
 
-![Operating System Types](https://upload.wikimedia.org/wikipedia/commons/4/43/Operating_system_placement.svg "Overview of Operating Systems")
+![Operating System Types](https://www.google.com/imgres?q=operating%20systems%20basics%20related%20icons&imgurl=https%3A%2F%2Ft4.ftcdn.net%2Fjpg%2F05%2F34%2F07%2F73%2F360_F_534077332_ybFBo23RPGQvc3OgdL9vvBtvZWiwUzsn.jpg&imgrefurl=https%3A%2F%2Fstock.adobe.com%2Fsearch%3Fk%3Doperating%2Bsystem%2Bicon&docid=LpOyA4--IsQw6M&tbnid=bhYqmhwzDolXNM&vet=12ahUKEwiK86zE15yKAxVA5ckDHcovMJQQM3oECGUQAA..i&w=590&h=360&hcb=2&ved=2ahUKEwiK86zE15yKAxVA5ckDHcovMJQQM3oECGUQAA)
