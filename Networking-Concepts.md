@@ -1,8 +1,10 @@
-# 🌐 Networking Concepts
+# Networking Concepts
 
-## 🌍 Key Topics
-- **Socket Programming**: 🌐 Enables network communication.
-- **Remote Procedure Calls (RPC)**: 📡 Executes code on remote systems.
-- **Packet Scheduling**: 🚦 Organizes network traffic.
+<img src="https://github.com/user-attachments/assets/2b7765e1-183f-48a6-b387-b2ae4f89d112" width="400" />
 
-![Networking](https://via.placeholder.com/800x400 "Networking")
+## Key Topics
+- **Socket Programming**: Enables network communication by creating endpoints for sending and receiving data.
+- **Remote Procedure Calls (RPC)**: Allows a program to execute code on a remote server as if it were a local procedure.
+- **Packet Scheduling**: Organizes and prioritizes network traffic to optimize performance and reduce delays.
+
+---
