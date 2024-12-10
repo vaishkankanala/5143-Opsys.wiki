@@ -9,6 +9,36 @@
 <button onclick="updateProgress(75)">Complete 75%</button>
 <button onclick="updateProgress(100)">Complete 100%</button>
 
+<style>
+.progress-container {
+    width: 100%;
+    background-color: #f3f3f3;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.progress-bar {
+    height: 30px;
+    width: 0;
+    background-color: #4caf50;
+    text-align: center;
+    line-height: 30px;
+    color: white;
+    border-radius: 15px;
+}
+.badge {
+    display: none;
+    padding: 10px;
+    background-color: gold;
+    color: white;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+.completed {
+    display: block;
+}
+</style>
+
+
 # 🎉 Welcome to the Operating Systems Wiki! 🚀
 
 Welcome to the ultimate guide to **Operating Systems (OS)**! Whether you're a beginner curious about how your computer works or an advanced learner diving into complex concepts, this Wiki has you covered!
