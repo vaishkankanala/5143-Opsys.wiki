@@ -30,5 +30,3 @@ Deadlocks can be prevented by breaking one of the necessary conditions. For exam
 Algorithms like **Banker’s Algorithm** ensure that the system always remains in a safe state by preemptively analyzing resource allocations.
 
 ---
-
-![Deadlock Graph](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Deadlock_graph.svg/800px-Deadlock_graph.svg.png "Deadlock Graph")
