@@ -1,5 +1,4 @@
 # 🌐 Wiki Navigation
----
 
 > 🌟 **Explore these topics to master Operating Systems concepts and improve your understanding of system design and architecture!**
 
