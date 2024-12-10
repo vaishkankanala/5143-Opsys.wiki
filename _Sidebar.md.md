@@ -1,7 +1,4 @@
 # 🌐 Wiki Navigation
-
-Welcome to the Operating Systems Wiki! Explore the topics below for an in-depth understanding of key concepts.
-
 ---
 
 ## 📂 **Operating System Basics**
@@ -119,13 +116,3 @@ Welcome to the Operating Systems Wiki! Explore the topics below for an in-depth 
 > 🌟 **Explore these topics to master Operating Systems concepts and improve your understanding of system design and architecture!**
 
 ---
-
-**Styling Tips**:
-1. **Emojis**: Emojis like 📂, 🧑‍💻, 🧠 add fun and make navigation more visually appealing.
-2. **Bold Headers**: Sections and key topics are bolded for easy identification.
-3. **Colorful Elements**: Use a combination of images and text to create visual contrast.
-4. **Interactive**: Links directly lead to topics, making navigation intuitive.
-
----
-
-With this design, the sidebar becomes a fun, colorful, and interactive way to explore your Wiki. Each section is linked to its corresponding topic, and the use of emojis helps break up the text visually.
