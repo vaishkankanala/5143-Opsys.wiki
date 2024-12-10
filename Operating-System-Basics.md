@@ -1,5 +1,5 @@
 # Operating System Basics
-![Operating Systems](https://github.com/user-attachments/assets/b30be733-8205-4363-8ffc-575ab86c27c0)
+<img src="https://github.com/user-attachments/assets/b30be733-8205-4363-8ffc-575ab86c27c0" width="400" />
 
 ## Core Concepts
 
