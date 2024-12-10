@@ -4,7 +4,8 @@ Welcome to the ultimate guide to **Operating Systems (OS)**! Whether you're a be
 
 ## 👶 **New to Operating Systems (OS) !?? Start Here!** 👇
 
-[What is an Operating System?](https://github.com/user-attachments/assets/f7b7883f-929c-4dea-8a8c-9e55931a9d70)
+https://github.com/user-attachments/assets/fb646c94-b434-49c2-8c1a-7f5076becbb8
+
 
 ## 🔍 **What’s Inside?**
 
